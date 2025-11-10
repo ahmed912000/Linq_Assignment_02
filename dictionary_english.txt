@@ -1,0 +1,4 @@
+Determine if any of the words in
+dictionary_english.txt (
+Read dictionary_english.txt into 
+Array of String First) contain the substring 'ei'
